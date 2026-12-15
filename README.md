@@ -262,14 +262,6 @@ Currently focused on strengthening my knowledge in:
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raki265-official-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raki265-official-ai&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
-</p>
-
----
 
 ## 🔥 GitHub Contribution Streak
 
