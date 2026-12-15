@@ -282,10 +282,8 @@ Currently focused on strengthening my knowledge in:
 ## 📈 GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raki265-official-ai&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=raki265-official-ai&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 </p>
-
----
 
 ## 🎯 Career Objective
 
