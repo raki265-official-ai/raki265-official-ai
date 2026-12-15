@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/pedduri-rakesh-318212427/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="./Resume.pdf">
+  <a href="./RAKESH.pdf">
     <img src="https://img.shields.io/badge/View%20Resume-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
   </a>
   <a href="https://github.com/raki265-official-ai">
